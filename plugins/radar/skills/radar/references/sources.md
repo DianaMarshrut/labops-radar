@@ -12,8 +12,6 @@
 | Битрикс24: календарь и задачи | коннектор-MCP, вход браузером | коннектор-MCP, вход браузером |
 ## Gmail и Google Календарь
 
-Гайд: https://guides.labopsai.pro/google-workspace-claude
-
 **Claude.** Коннекторы есть на всех тарифах, включая Free.
 1. «Customize» → «Connectors».
 2. «Gmail» → «Connect» → войди в Google-аккаунт.

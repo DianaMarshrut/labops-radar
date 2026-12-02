@@ -1,4 +1,4 @@
-sha256 ad830e9640d8eef858f08e59219d5e5dab3fcc9dc7441f2f374e2fe455567635
+sha256 447e30f800cc76d4cc78796f22976cadb5447524721e04914f12893ef2d628b4
 radar/SKILL.md
 radar/references/briefing-rules.md
 radar/references/sources.md
