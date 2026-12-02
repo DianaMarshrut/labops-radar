@@ -42,7 +42,7 @@ codex plugin marketplace add DianaMarshrut/labops-radar
    Гайд: https://guides.labopsai.pro/google-workspace-claude
 2. **Яндекс Почта / Яндекс 360** — через пересылку на Gmail.
    Шаги: внутри навыка → «Источники данных».
-3. **Outlook (Microsoft 365)** — через коннектор Microsoft 365.
+3. **Яндекс (Почта, Календарь, Трекер)** — через MCP-сервер Яндекса.
 
 **Задачи:**
 4. **Битрикс24** — через MCP.
